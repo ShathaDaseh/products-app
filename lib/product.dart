@@ -1,10 +1,11 @@
 class Product {
-  int? id;
+  final int id;
   String name;
   int quantity;
   double price;
+
   Product({
-    this.id,
+    required this.id,
     required this.name,
     required this.quantity,
     required this.price,
