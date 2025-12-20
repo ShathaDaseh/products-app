@@ -1,3 +1,4 @@
+// ignore: file_names
 import 'package:flutter/material.dart';
 import 'package:products_app/details_page.dart';
 import 'package:products_app/product.dart';
